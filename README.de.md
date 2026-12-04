@@ -93,7 +93,7 @@ Positionen sind **Pixel ab der linken oberen Ecke der Komposition**; Zeiten sind
 
 ## Voraussetzungen
 
-- **EffectCraft** mit `effectcraft-cli` (getestet mit **0.7.0**); siehe [Plattformen](#plattformen)
+- **EffectCraft** mit `effectcraft-cli` (getestet mit **0.26.0**); siehe [Plattformen](#plattformen)
 - Node.js ≥ 20 (bei `.mcpb`-Installationen in Claude Desktop enthalten)
 
 ## Installation
@@ -168,7 +168,7 @@ npm run pack:codex  # Codex-Plugin-Zip
 Linux-Test in Docker (zuerst `effectcraft-<Version>-linux-x86_64.tar.gz` entpacken):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/pfad/zu/effectcraft-0.7.0-linux-x86_64:/opt/effectcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/pfad/zu/effectcraft-0.26.0-linux-x86_64:/opt/effectcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## Lizenz
