@@ -29,7 +29,7 @@ Projet frère de [lightcraft-mcp-server](https://github.com/jhonsu01/lightcraft-
 
 | Système | Paquet EffectCraft à installer | Où le serveur le trouve (sans réglage) | État |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI ou zip portable | `C:\Program Files\EffectCraft`, `%LOCALAPPDATA%\Programs\EffectCraft`, `PATH` | ✅ Vérifié (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI ou zip portable | `C:\Program Files\EffectCraft`, `C:\Program Files\ArtCraft\EffectCraft`, `%LOCALAPPDATA%\Programs\EffectCraft`, `PATH` | ✅ Vérifié (Windows 11) |
 | **Linux** (x86_64, aarch64) | `.deb`, `.rpm` ou `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/effectcraft/bin`, `~/.local/bin`, `PATH` | ✅ Vérifié (Debian 12, sans interface) |
 | **macOS** 11+ (Apple silicon et Intel) | `.dmg` (l'app) **plus** `effectcraft-cli-<version>-macos-universal.zip` | `/Applications/EffectCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Pris en charge, pas encore testé sur Mac |
 

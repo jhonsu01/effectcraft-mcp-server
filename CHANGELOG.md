@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.6] - 2026-12-05
+### Fixed
+- `EFFECTCRAFT_DIR` naming a folder called like the app (e.g. `D:\Tools\EffectCraft`) was taken for the macOS executable and
+  the folder above it was searched, so `effectcraft-cli` was not found. Now that only happens when the folder does not
+  hold the CLI.
+### Added
+- EffectCraft is also found in `C:\Program Files\ArtCraft\EffectCraft`, where the ArtCraft Launcher installs the Craft apps.
+### Verified
+- Windows 11: unit tests (new install-detection tests fail on 1.0.5) and every end-to-end check pass.
+
 ## [1.0.5] - 2026-10-13
 ### Added
 - DeepSeek Harness: the plugin folder in the Craft Bridges marketplace is also a Harness bundle (`cordis.patch.yml`
